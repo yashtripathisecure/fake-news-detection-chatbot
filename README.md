@@ -1,6 +1,6 @@
 # 📰 TruthCheck – AI-Powered Fake News Detection Chatbot
 
-### AI-Assisted Misinformation Analysis..
+### AI-Assisted Misinformation Analysis....
 
 TruthCheck is an AI-powered fake news detection chatbot designed to help users analyze news articles, headlines, and text to identify potentially misleading or false information.
 
